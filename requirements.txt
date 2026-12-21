@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+tortoise-orm
+aerich
+aiomysql
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+python-dotenv
